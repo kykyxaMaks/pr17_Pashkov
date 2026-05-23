@@ -1,0 +1,28 @@
+﻿<Window x:Class="pr17_Pashkov.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:pr17_Pashkov"
+        mc:Ignorable="d"
+        Title="LINQ" Height="450" Width="800">
+    <DockPanel>
+        <Menu DockPanel.Dock="Top">
+            <MenuItem Header="Задание" Click="MenuItem_Click">
+                <MenuItem Header="Задание 1" Click="Task1_Click"/>
+                <MenuItem Header="Задание 2" Click="Task2_Click"/>
+            </MenuItem>
+            
+        </Menu>
+
+        <Grid Margin="10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+            <TextBox x:Name="InputBox" Margin="0,0,0,10" Height="80" TextWrapping="Wrap"/>
+            <Button x:Name="ActionButton" Grid.Row="1" Height="30" Width="150" Content="Выполнить" HorizontalAlignment="Left" Click="Execute_Click"/>
+            <TextBox x:Name="ResultBox" Grid.Row="1" Margin="160,0,0,0" TextWrapping="Wrap" IsReadOnly="True"/>
+        </Grid>
+    </DockPanel>
+</Window>
